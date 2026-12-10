@@ -9,7 +9,7 @@
     "test:samples": "node ./src/tailwind2css.js test-samples ./test-samples/output.css"
   },
   "bin": {
-    "tailwind2css": "./src/tailwind2css.js"
+    "tailwind2css": "src/tailwind2css.js"
   },
   "keywords": [
     "Angular Flex Layout",
