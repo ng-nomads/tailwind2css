@@ -17,7 +17,7 @@ Tailwind2CSS is a tool that converts Tailwind-like classes used in your project 
 You can use this tool directly with `npx`:
 
 ```bash
-npx @ngnomads/tailwind2css <targetDirectory> <outputCssFile>
+npx @ng-nomads/tailwind2css <targetDirectory> <outputCssFile>
 ```
 
 ## Usage
@@ -26,10 +26,10 @@ npx @ngnomads/tailwind2css <targetDirectory> <outputCssFile>
 
 ```bash
 # Convert all Tailwind classes in 'src' directory to 'output.css'
-npx @ngnomads/tailwind2css src ./output.css
+npx @ng-nomads/tailwind2css src ./output.css
 
 # Convert all classes in 'projects' directory
-npx @ngnomads/tailwind2css projects ./styles.css
+npx @ng-nomads/tailwind2css projects ./styles.css
 ```
 
 ### Example
@@ -96,7 +96,7 @@ The test suite:
 
 ```bash
 # Clone the repository
-git clone https://github.com/bharathmuppa/tailwind2css.git
+git clone https://github.com/ng-nomads/tailwind2css.git
 
 # Install dependencies
 npm install
