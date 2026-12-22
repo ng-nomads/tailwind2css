@@ -1,0 +1,6 @@
+Scanning pattern: basic-spacing/input/**/*.{html,ts,scss}
+Found 1 files to process
+Extracted 100 unique classes
+Generated 97 CSS rules
+CSS file generated: basic-spacing/out.css
+exit:0

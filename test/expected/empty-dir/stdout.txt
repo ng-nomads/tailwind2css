@@ -1,0 +1,6 @@
+Scanning pattern: empty-dir/input/**/*.{html,ts,scss}
+Found 0 files to process
+Extracted 0 unique classes
+Generated 0 CSS rules
+CSS file generated: empty-dir/out.css
+exit:0

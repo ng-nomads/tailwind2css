@@ -1,0 +1,6 @@
+Scanning pattern: readme/**/*.{html,ts,scss}
+Found 9 files to process
+Extracted 28 unique classes
+Generated 24 CSS rules
+CSS file generated: readme/out.css
+exit:0

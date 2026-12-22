@@ -1,0 +1,7 @@
+:root { --spacing: 1px; }
+
+.flex { display: flex; }
+
+.p-4 { padding: 1rem; }
+
+.gap-2 { gap: 0.5rem; }

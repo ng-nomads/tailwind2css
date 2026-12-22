@@ -1,0 +1,6 @@
+Scanning pattern: basic-grid/input/**/*.{html,ts,scss}
+Found 1 files to process
+Extracted 63 unique classes
+Generated 63 CSS rules
+CSS file generated: basic-grid/out.css
+exit:0

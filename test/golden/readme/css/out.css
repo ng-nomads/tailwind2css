@@ -1,0 +1,13 @@
+:root { --spacing: 1px; }
+
+.flex { display: flex; }
+
+.flex-row { flex-direction: row; }
+
+.justify-between { justify-content: space-between; }
+
+.items-center { align-items: center; }
+
+.gap-4 { gap: 1rem; }
+
+.flex-1 { flex: 1; }

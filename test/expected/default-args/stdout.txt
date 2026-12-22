@@ -1,0 +1,6 @@
+Scanning pattern: projects/**/*.{html,ts,scss}
+Found 1 files to process
+Extracted 3 unique classes
+Generated 3 CSS rules
+CSS file generated: ./tailwind.css
+exit:0

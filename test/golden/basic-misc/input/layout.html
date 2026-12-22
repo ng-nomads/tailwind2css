@@ -1,0 +1,12 @@
+<div class="flex flex-row flex-col flex-wrap flex-nowrap flex-wrap-reverse flex-auto flex-initial flex-none flex-1 flex-2 flex-1/2 flex-3/4 flex-(--f) flex-[1_1_100%] flex-[0_0_auto]">
+ <p class="justify-start justify-end justify-center justify-between justify-around justify-evenly justify-stretch justify-baseline justify-normal"></p>
+ <p class="items-start items-end items-center items-baseline items-stretch self-auto self-start self-end self-center self-stretch self-baseline"></p>
+ <p class="w-full h-full min-w-full min-h-full box-border w-[10px] h-[20rem] max-w-[100%] max-h-[50vh] bg-[#fff] bg-[rgb(0,_0,_0)]"></p>
+ <p class="bg-red-500 bg-blue-500 bg-green-500 bg-yellow-500 bg-purple-300 gap-0 gap-1 gap-2 gap-3 gap-4 gap-5 gap-6 gap-7 gap-8 gap-9 gap-10 gap-11 gap-[16px] gap-[1rem_2rem]"></p>
+ <p class="hover:flex md:p-4 sm:gap-2 unknown-class not-tailwind"></p>
+</div>
+<div [ngClass]="{'flex p-2': cond, 'm-4 gap-4': !cond}"></div>
+<div [ngClass]="['flex-col', 'items-center']"></div>
+<div ng-class="flex-row justify-center"></div>
+<div [ngClass]="cond ? 'flex-wrap w-full' : 'h-full'"></div>
+<div class='flex-none self-end'></div>

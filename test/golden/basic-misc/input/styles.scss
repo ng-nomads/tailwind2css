@@ -1,0 +1,4 @@
+.card { @apply flex flex-col gap-4 p-4 m-2 items-center; }
+.x { @apply justify-between
+  w-full; }
+.y { @apply hover:bg-red-500 mt-[3px] self-center; }

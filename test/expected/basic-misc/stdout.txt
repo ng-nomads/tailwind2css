@@ -1,0 +1,6 @@
+Scanning pattern: basic-misc/input/**/*.{html,ts,scss}
+Found 5 files to process
+Extracted 123 unique classes
+Generated 109 CSS rules
+CSS file generated: basic-misc/out.css
+exit:0

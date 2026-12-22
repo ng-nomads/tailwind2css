@@ -1,0 +1,219 @@
+:root { --spacing: 1px; }
+
+.flex { display: flex; }
+
+.gap-4 { gap: 1rem; }
+
+.items-center { align-items: center; }
+
+.justify-between { justify-content: space-between; }
+
+.w-full { width: 100%; }
+
+.bg-red-500 { background-color: #f56565; }
+
+.self-center { align-self: center; }
+
+.m-2 { margin: 0.5rem; }
+
+.p-4 { padding: 1rem; }
+
+.flex-col { flex-direction: column; }
+
+.mt-\[3px\] { margin-top: 3px; }
+
+.flex-row { flex-direction: row; }
+
+.flex-wrap { flex-wrap: wrap; }
+
+.flex-nowrap { flex-wrap: nowrap; }
+
+.flex-wrap-reverse { flex-wrap: wrap-reverse; }
+
+.flex-auto { flex: 1 1 auto; }
+
+.flex-initial { flex: 0 1 auto; }
+
+.flex-none { flex: none; }
+
+.flex-1 { flex: 1; }
+
+.flex-2 { flex: 2; }
+
+.flex-1\/2 { flex: calc(1/2 * 100%); }
+
+.flex-3\/4 { flex: calc(3/4 * 100%); }
+
+.flex-\(--f\) { flex: var(--f); }
+
+.flex-\[1_1_100\%\] { flex: 1 1 100%; }
+
+.flex-\[0_0_auto\] { flex: 0 0 auto; }
+
+.justify-start { justify-content: flex-start; }
+
+.justify-end { justify-content: flex-end; }
+
+.justify-center { justify-content: center; }
+
+.justify-around { justify-content: space-around; }
+
+.justify-evenly { justify-content: space-evenly; }
+
+.justify-stretch { justify-content: stretch; }
+
+.justify-baseline { justify-content: baseline; }
+
+.justify-normal { justify-content: normal; }
+
+.items-start { align-items: flex-start; }
+
+.items-end { align-items: flex-end; }
+
+.items-baseline { align-items: baseline; }
+
+.items-stretch { align-items: stretch; }
+
+.self-auto { align-self: auto; }
+
+.self-start { align-self: flex-start; }
+
+.self-end { align-self: flex-end; }
+
+.self-stretch { align-self: stretch; }
+
+.self-baseline { align-self: baseline; }
+
+.h-full { height: 100%; }
+
+.min-w-full { min-width: 100%; }
+
+.min-h-full { min-height: 100%; }
+
+.box-border { box-sizing: border-box; }
+
+.w-\[10px\] { width: 10px; }
+
+.h-\[20rem\] { height: 20rem; }
+
+.max-w-\[100\%\] { max-width: 100%; }
+
+.max-h-\[50vh\] { max-height: 50vh; }
+
+.bg-\[\#fff\] { background-color: #fff; }
+
+.bg-\[rgb\(0\,_0\,_0\)\] { background-color: rgb(0, 0, 0); }
+
+.bg-blue-500 { background-color: #4299e1; }
+
+.bg-green-500 { background-color: #48bb78; }
+
+.bg-yellow-500 { background-color: #ecc94b; }
+
+.gap-0 { gap: 0px; }
+
+.gap-1 { gap: 0.25rem; }
+
+.gap-2 { gap: 0.5rem; }
+
+.gap-3 { gap: 0.75rem; }
+
+.gap-5 { gap: 1.25rem; }
+
+.gap-6 { gap: 1.5rem; }
+
+.gap-7 { gap: 1.75rem; }
+
+.gap-8 { gap: 2rem; }
+
+.gap-9 { gap: 2.25rem; }
+
+.gap-10 { gap: 2.5rem; }
+
+.gap-\[16px\] { gap: 16px; }
+
+.gap-\[1rem_2rem\] { gap: 1rem 2rem; }
+
+.p-2 { padding: 0.5rem; }
+
+.m-4 { margin: 1rem; }
+
+.grid { display: grid; }
+
+.grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.grid-rows-2 { grid-template-rows: repeat(2, minmax(0, 1fr)); }
+
+.col-span-2 { grid-column: span 2 / span 2; }
+
+.row-span-2 { grid-row: span 2 / span 2; }
+
+.grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.col-start-1 { grid-column-start: 1; }
+
+.col-end-3 { grid-column-end: 3; }
+
+.p-3 { padding: 0.75rem; }
+
+.col-span-full { grid-column: 1 / -1; }
+
+.col-auto { grid-column: auto; }
+
+.grid-rows-3 { grid-template-rows: repeat(3, minmax(0, 1fr)); }
+
+.p-6 { padding: 1.5rem; }
+
+.row-start-1 { grid-row-start: 1; }
+
+.row-end-3 { grid-row-end: 3; }
+
+.px-2 { padding-inline: 0.5rem; }
+
+.py-4 { padding-block: 1rem; }
+
+.row-span-full { grid-row: 1 / -1; }
+
+.px-4 { padding-inline: 1rem; }
+
+.py-2 { padding-block: 0.5rem; }
+
+.row-auto { grid-row: auto; }
+
+.px-3 { padding-inline: 0.75rem; }
+
+.py-3 { padding-block: 0.75rem; }
+
+.grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.grid-flow-row { grid-auto-flow: row; }
+
+.auto-cols-auto { grid-auto-columns: auto; }
+
+.m-1 { margin: 0.25rem; }
+
+.auto-cols-fr { grid-auto-columns: minmax(0, 1fr); }
+
+.auto-rows-min { grid-auto-rows: min-content; }
+
+.col-span-3 { grid-column: span 3 / span 3; }
+
+.grid-flow-col { grid-auto-flow: column; }
+
+.col-start-3 { grid-column-start: 3; }
+
+.col-end-5 { grid-column-end: 5; }
+
+.row-start-2 { grid-row-start: 2; }
+
+.row-end-4 { grid-row-end: 4; }
+
+.m-3 { margin: 0.74rem; }
+
+.mx-2 { margin-inline: 0.5rem; }
+
+.my-4 { margin-block: 1rem; }
+
+.p-1 { padding: 0.25rem; }
+
+.mt-4 { margin-top: 1rem; }
