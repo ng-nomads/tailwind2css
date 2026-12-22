@@ -18,7 +18,7 @@
     "CSS"
   ],
   "author": "bharathmuppa",
-  "license": "ISC",
+  "license": "MIT",
   "publishConfig": {
     "access": "public"
   },
@@ -31,5 +31,8 @@
   },
   "bugs": {
     "url": "https://github.com/ng-nomads/tailwind2css/issues"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

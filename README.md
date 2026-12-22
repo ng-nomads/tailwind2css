@@ -95,6 +95,6 @@ If you give no arguments, the tool scans `projects` and writes `./tailwind.css`.
 
 ## License
 
-ISC
+MIT
 
 Contributing: see the [GitHub repo](https://github.com/ng-nomads/tailwind2css).
