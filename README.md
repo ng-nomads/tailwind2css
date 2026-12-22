@@ -1,114 +1,100 @@
-# Tailwind2CSS
+# @ng-nomads/tailwind2css
 
-Tailwind2CSS is a tool that converts Tailwind-like classes used in your project files (HTML, TypeScript, SCSS) into standard CSS rules. This can be useful if you want to migrate away from Tailwind classes to plain CSS, or simply need a static CSS output for your project.
+[![npm version](https://img.shields.io/npm/v/@ng-nomads/tailwind2css.svg)](https://www.npmjs.com/package/@ng-nomads/tailwind2css)
 
-## Features
+Command-line tool that finds the Tailwind classes in your project and writes plain CSS rules for them. Use it to move away from Tailwind or to get a static CSS file.
 
-- **Recursive File Scanning:** Scans through a specified directory for files with `.html`, `.ts`, and `.scss` extensions.
-- **Class Extraction:** Extracts unique Tailwind-like classes including those used in `@apply` directives in SCSS.
-- **CSS Generation:** Generates corresponding CSS rules based on common Tailwind classes and custom utility classes.
-- **Flex Layout Support:** Convert flex utilities (flex, flex-row, justify-center, items-center, etc.)
-- **Grid Layout Support:** Convert grid utilities (grid, grid-cols-*, col-span-*, row-start-*, etc.)
-- **Spacing Utilities:** Convert gap, padding, and margin classes
-- **Cross-Platform:** Works on Mac, Windows, and Linux
+Site: https://tailwind2css.ngnomads.dev/
 
-## Installation
-
-You can use this tool directly with `npx`:
+## Quick start
 
 ```bash
-npx @ng-nomads/tailwind2css <targetDirectory> <outputCssFile>
+npx @ng-nomads/tailwind2css <folder> <output.css>
 ```
 
-## Usage
-
-### Basic Usage
+For example:
 
 ```bash
-# Convert all Tailwind classes in 'src' directory to 'output.css'
-npx @ng-nomads/tailwind2css src ./output.css
+npx @ng-nomads/tailwind2css src ./tailwind.css
+```
 
-# Convert all classes in 'projects' directory
+The tool reads every `.html`, `.ts` and `.scss` file in the folder and its sub-folders. It collects the Tailwind classes. Then it writes one CSS file with a rule for each class.
+
+## Example
+
+Input, `src/a.html`:
+
+```html
+<div class="flex flex-row justify-between items-center gap-4"><span class="flex-1">Hi</span></div>
+```
+
+Output, `out.css`:
+
+```css
+:root { --spacing: 1px; }
+
+.flex { display: flex; }
+
+.flex-row { flex-direction: row; }
+
+.justify-between { justify-content: space-between; }
+
+.items-center { align-items: center; }
+
+.gap-4 { gap: 1rem; }
+
+.flex-1 { flex: 1; }
+```
+
+## Common tasks
+
+Create one CSS file for a whole Angular workspace:
+
+```bash
 npx @ng-nomads/tailwind2css projects ./styles.css
 ```
 
-### Example
-
-**Input HTML:**
-```html
-<div class="grid grid-cols-3 gap-4">
-  <div class="col-span-2 p-4">Item 1</div>
-  <div class="flex justify-center items-center p-2">Item 2</div>
-</div>
-```
-
-**Output CSS:**
-```css
-.grid { display: grid; }
-.grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.gap-4 { gap: 1rem; }
-.col-span-2 { grid-column: span 2 / span 2; }
-.p-4 { padding: 1rem; }
-.flex { display: flex; }
-.justify-center { justify-content: center; }
-.items-center { align-items: center; }
-.p-2 { padding: 0.5rem; }
-```
-
-## Testing
-
-Run the test suite to verify the conversion works correctly:
+Convert one app only:
 
 ```bash
-# Run automated tests (compares expected vs actual output)
-npm test
-
-# Generate sample output for manual inspection
-npm run test:samples
+npx @ng-nomads/tailwind2css src/app ./src/app-tailwind.css
 ```
 
-The test suite:
-- ✅ Converts sample HTML files with flex and grid classes
-- ✅ Compares actual output with expected output
-- ✅ Shows detailed diff if tests fail
-- ✅ Auto-cleans up test files on success
+Use the classes from `@apply` in SCSS: no extra step. The tool reads `@apply` lines in `.scss` files.
 
-## Supported Utilities
+Use the classes from `[ngClass]` and `ng-class`: no extra step. The tool reads string values inside them.
 
-### Grid Layout
-- `grid`, `grid-cols-*`, `grid-rows-*`
-- `col-span-*`, `col-start-*`, `col-end-*`, `col-auto`
-- `row-span-*`, `row-start-*`, `row-end-*`, `row-auto`
-- `grid-flow-row`, `grid-flow-col`, `grid-flow-dense`
-- `auto-cols-*`, `auto-rows-*`
+Check the result: the tool prints how many classes it found and how many CSS rules it wrote. If the two numbers differ, the tool skipped some classes because it does not support them.
 
-### Flex Layout
-- `flex`, `flex-row`, `flex-col`, `flex-wrap`
-- `flex-auto`, `flex-initial`, `flex-none`, `flex-1`, `flex-2`
-- `justify-*`, `items-*`, `self-*`
+## Options
 
-### Spacing
-- `gap-*`, `gap-x-*`, `gap-y-*`
-- `p-*`, `px-*`, `py-*`, `pt-*`, `pr-*`, `pb-*`, `pl-*`
-- `m-*`, `mx-*`, `my-*`, `mt-*`, `mr-*`, `mb-*`, `ml-*`
+The tool has two positional arguments. It has no flags.
 
-## Development
+| Argument | Default | Description |
+| --- | --- | --- |
+| `<folder>` | `projects` | Folder to scan. The tool scans `.html`, `.ts` and `.scss` files in all sub-folders. |
+| `<output.css>` | `./tailwind.css` | CSS file to write. The tool overwrites it if it exists. |
 
-```bash
-# Clone the repository
-git clone https://github.com/ng-nomads/tailwind2css.git
+If you give no arguments, the tool scans `projects` and writes `./tailwind.css`.
 
-# Install dependencies
-npm install
+## Supported utilities
 
-# Run tests
-npm test
-```
+- Grid: `grid`, `grid-cols-*`, `grid-rows-*`, `col-span-*`, `col-start-*`, `col-end-*`, `row-span-*`, `row-start-*`, `row-end-*`, `grid-flow-*`, `auto-cols-*`, `auto-rows-*`
+- Flex: `flex`, `flex-row`, `flex-col`, `flex-wrap`, `flex-auto`, `flex-initial`, `flex-none`, `flex-1`, `flex-2`, `justify-*`, `items-*`, `self-*`
+- Spacing: `gap-*`, `gap-x-*`, `gap-y-*`, `p-*`, `px-*`, `py-*`, `pt-*`, `pr-*`, `pb-*`, `pl-*`, `m-*`, `mx-*`, `my-*`, `mt-*`, `mr-*`, `mb-*`, `ml-*`
+
+## What it does not do
+
+- It does not support every Tailwind class. It skips classes it does not know.
+- It does not support variants such as `md:` or `hover:`. The tool can write the plain rule (for example `.flex`) and ignore the variant. Check these classes by hand.
+- It does not change your source files. It only writes the CSS file.
+
+## Requirements
+
+- Node.js 20 or later.
 
 ## License
 
 ISC
 
-## Author
-
-bharathmuppa
+Contributing: see the [GitHub repo](https://github.com/ng-nomads/tailwind2css).

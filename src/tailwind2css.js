@@ -7,10 +7,10 @@
  * class names, and generates a CSS file with rules for each unique class.
  *
  * Usage:
- *   npx @ngnomads/tailwind2css <targetDirectory> <outputCssFile>
+ *   npx @ng-nomads/tailwind2css <targetDirectory> <outputCssFile>
  *
  * Example:
- *   npx @ngnomads/tailwind2css projects ./src/styles.css
+ *   npx @ng-nomads/tailwind2css projects ./src/styles.css
  */
 
 // ------------------------------
