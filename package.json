@@ -1,6 +1,6 @@
 {
   "name": "@ng-nomads/tailwind2css",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Change Tailwind CSS classes to plain CSS.",
   "main": "./src/tailwind2css.js",
   "homepage": "https://tailwind2css.ngnomads.dev/",
